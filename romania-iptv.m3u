@@ -12,9 +12,9 @@ https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8
 #EXTINF:-1,A7TV
 https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 #EXTINF:-1,Acasă TV
-https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-pro2/playlist/rum/live_fullhd.m3u8
+https://vid.hls.protv.ro/pro2n/pro2_high/index.m3u8?1
 #EXTINF:-1,Acasă Gold
-https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-progold/playlist/rum/live_fullhd.m3u8
+https://vid.hls.protv.ro/progoldn/progold_high/index.m3u8?1
 #EXTINF:-1,Antena Stars
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi10/live2_aws4_sdi10_5000k.m3u8
 #EXTINF:-1,Happy Channel
@@ -63,7 +63,7 @@ http://92.180.26.103:80/stream/93/index.m3u8
 https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/5928.m3u8
 
 #EXTINF:-1,PRO Cinema
-https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-procinema/playlist/rum/live_fullhd.m3u8
+https://vid.hls.protv.ro/procineman/procinema_high/index.m3u8?1
 #EXTINF:-1,CineWow
 https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8
 #EXTINF:-1,Comedy Play
