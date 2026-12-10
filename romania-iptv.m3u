@@ -1,23 +1,12 @@
 #EXTM3U
 #PLAYLIST:Popular Romania IPTV - CODECS.COM
 
-        TvChannel("TVR 1", "https://cool-tv.net/ch/tvr1.htm"),
-        TvChannel("TVR 2", "https://cool-tv.net/ch/tvr2.htm"),
-        TvChannel("PRO TV", "https://cool-tv.net/ch/protv.htm"),
-        TvChannel("A1 HD", "https://cool-tv.net/ch/an1.htm"),
-        TvChannel("Kanal D", "https://cool-tv.net/ch/cd-s1.htm"),
-        TvChannel("Kanal D2", "https://cool-tv.net/ch/cd-s2.htm"),
-        TvChannel("Prima TV", "https://cool-tv.net/ch/primatv.htm"),
-        TvChannel("National TV", "https://cool-tv.net/ch/nationaltv.htm"),
-        TvChannel("TVR 3", "https://cool-tv.net/ch/tvr3-s1.htm"),
-        TvChannel("TVR International", "https://cool-tv.net/ch/tvr-inter-s1.htm"),
-        TvChannel("PRO Cinema", "https://cool-tv.net/ch/procinema.htm"),
-        TvChannel("Acasa TV", "https://cool-tv.net/ch/acasatv.htm"),
-        TvChannel("Acasa Gold", "https://cool-tv.net/ch/acasatv-gold.htm"),
-        TvChannel("AStars", "https://cool-tv.net/ch/an2-s1.htm"),
-        TvChannel("Happy", "https://cool-tv.net/ch/euforia.htm"),
-        TvChannel("Film Cafe", "https://cool-tv.net/ch/film-cafe.htm"),
-        TvChannel("National 24 Plus", "https://cool-tv.net/ch/n24.htm"),
-        TvChannel("Canal 33", "https://cool-tv.net/ch/canal-33.htm"),
-        TvChannel("Dizi", "https://cool-tv.net/ch/dizy.htm"),
-        TvChannel("Nasul TV", "https://cool-tv.net/ch/nasul-tv.htm")
+
+#EXTINF:-1,PRO TV
+https://cool-tv.net/ch/protv.htm
+#EXTINF:-1, Kanal D
+https://cool-tv.net/ch/cd-s1.htm"
+#EXTINF:-1,Kanal D2
+https://cool-tv.net/ch/cd-s2.htm
+#EXTINF:-1,Prima TV
+https://cool-tv.net/ch/primatv.htm
