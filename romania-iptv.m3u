@@ -3,6 +3,10 @@
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 #EXTINF:-1,PRO TV
 http://91.235.165.117:8001/play/a08s/index.m3u8
+#EXTINF:-1,Kanal D
+https://stream1.kanald.ro/iphone/knd-live_mid/index.m3u8
+#EXTINF:-1,Prima TV
+http://89.44.231.73:7000/primatv
 #EXTINF:-1,TVR 1
 https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8
 #EXTINF:-1,TVR 2
@@ -17,20 +21,12 @@ http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSecon
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi10/live2_aws4_sdi10_5000k.m3u8
 #EXTINF:-1,Happy Channel
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_5000k.m3u8
-#EXTINF:-1,Kanal D
-https://stream1.kanald.ro/iphone/knd-live_mid/index.m3u8
 #EXTINF:-1,Kanal D2
 https://stream2.kanald.ro/iphone/knd2-live.m3u8
-#EXTINF:-1,Prima TV
-http://89.44.231.73:7000/primatv
 #EXTINF:-1,Național TV
 https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8
 #EXTINF:-1,Național 24 Plus
 https://hls01ns.antenaplay.ro/hls/n24-plus-sd/index.m3u8
-#EXTINF:-1,Favorit TV
-https://hls02ns.antenaplay.ro/hls/favorit-sd/index.m3u8
-#EXTINF:-1,Trinitas TV
-https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8
 
 #EXTINF:-1,Digi24
 https://edge-ar.rcs-rds.ro/digi24ar/hd.m3u8
@@ -72,6 +68,11 @@ https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8
 https://nosignal1.antenaplay.ro/hls/fb-love-and-crime-sd/index.m3u8
 #EXTINF:-1, WarnerTV
 http://91.235.165.117:8001/play/a08h/index.m3u8
+
+#EXTINF:-1,Favorit TV
+https://hls02ns.antenaplay.ro/hls/favorit-sd/index.m3u8
+#EXTINF:-1,Trinitas TV
+https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8
 
 #EXTINF:-1,Travel Mix
 https://hls02ns.antenaplay.ro/hls/travel-mix-hd/index.m3u8
