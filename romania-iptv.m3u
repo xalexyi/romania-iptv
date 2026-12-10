@@ -3,8 +3,6 @@
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 #EXTINF:-1,PRO TV
 http://91.235.165.117:8001/play/a08s/index.m3u8
-#EXTINF:-1,PRO TV
-http://85.14.32.26:8800/udp/239.100.10.209:5000
 #EXTINF:-1,Kanal D
 https://stream1.kanald.ro/iphone/knd-live.m3u8
 #EXTINF:-1,Prima TV
