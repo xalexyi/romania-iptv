@@ -3,10 +3,12 @@
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 #EXTINF:-1,PRO TV
 http://91.235.165.117:8001/play/a08s/index.m3u8
+#EXTINF:-1,PRO TV
+http://85.14.32.26:8800/udp/239.100.10.209:5000
 #EXTINF:-1,Kanal D
-https://stream1.kanald.ro/iphone/knd-live_low/index.m3u8
+https://stream1.kanald.ro/iphone/knd-live.m3u8
 #EXTINF:-1,Prima TV
-https://stream1.1616.ro:1945/prima/livestream/playlist.m3u8
+http://89.44.231.73:7000/primatv
 #EXTINF:-1,TVR 1
 https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8
 #EXTINF:-1,TVR 2
@@ -14,15 +16,15 @@ https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8
 #EXTINF:-1,TVR 3
 https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8
 #EXTINF:-1,Acasă TV
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-pro2/live_fullhd?offsetSeconds=0
+http://91.235.165.117:8002/play/a024/index.m3u8
 #EXTINF:-1,Acasă Gold
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0
+http://91.235.165.117:8002/play/a026/index.m3u8
 #EXTINF:-1,Antena Stars
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi10/live2_aws4_sdi10_5000k.m3u8
 #EXTINF:-1,Happy Channel
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_5000k.m3u8
 #EXTINF:-1,Kanal D2
-https://stream2.kanald.ro/iphone/live.m3u8
+https://stream2.kanald.ro/iphone/knd2-live.m3u8
 #EXTINF:-1,Național TV
 https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8
 #EXTINF:-1,Național 24 Plus
